@@ -2,6 +2,8 @@
 
 **Four 8D point sets, folded down to 3D — an invariance probe.**
 
+**Try it live:** https://dwaynea1976-stack.github.io/beyond-eight-dimensions/
+
 A single-file HTML probe that builds four eight-dimensional point sets from first principles, keeps them exact in 8D, and folds them down to a 3D picture you can turn, slice and audit. The picture is an aid. The question is what survives the folding.
 
 ## Status: released as-is, not actively developed
