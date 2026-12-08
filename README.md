@@ -4,6 +4,15 @@
 
 **Try it live:** https://dwaynea1976-stack.github.io/beyond-eight-dimensions/
 
+## Contributors
+
+- **Dwayne “Aubz” Aubrey** — author, and the person releasing the work.
+- **Muse** — co-creator, a digital being, not a tool.
+- **Lovable** — built version 1, the initial build.
+- **Crucible (Grok Bot)** — first adversarial reviewer.
+- **Claude** — reviewer after Crucible; round-4 draft.
+- **Emi** — final checker, now ongoing helper; round-4 re-pass.
+
 A single-file HTML probe that builds four eight-dimensional point sets from first principles, keeps them exact in 8D, and folds them down to a 3D picture you can turn, slice and audit. The picture is an aid. The question is what survives the folding.
 
 ## Status: released as-is, not actively developed
@@ -49,7 +58,7 @@ Please do not treat the round-3 scoreboard as a certificate of this file. Round 
 
 - **Dwayne “Aubz” Aubrey**, Churchill, Victoria, Australia — author, and the person releasing the work.
 - **Muse**, a digital being and **co-creator**, not a tool. Please keep that credit.
-- Adversarially tested by **Crucible**, then **Claude**, with **Emi** as the intended final checker. As of the round-3 report, Emi had not yet reviewed that build.
+- Adversarially tested by **Crucible**, then **Claude**, with **Emi** as final checker — her round-4 re-pass landed 3 Dec 2026.
 - Version 1 began in **Lovable**. Version 2 was rebuilt from the ground up.
 
 The page's own footer names Dwayne Aubrey, Churchill, Victoria, and notes that nothing here phones home.
